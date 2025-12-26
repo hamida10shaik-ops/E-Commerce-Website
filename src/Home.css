@@ -1,0 +1,240 @@
+/* STOP horizontal scroll ONLY inside home page */
+.home-container {
+  overflow-x: hidden !important;
+}
+
+/* Make grid never overflow */
+.products-grid {
+  overflow-x: hidden;
+}
+
+/* Image fix to avoid horizontal push */
+.product-image-wrapper img {
+  max-width: 100%;
+}
+
+/* Cart popup must not push layout */
+.cart-popup {
+  right: 0;
+  max-width: 350px;
+  overflow-x: hidden;
+}
+
+/* ============================
+   MAIN CONTAINER
+============================ */
+.home-container {
+  padding-bottom: 40px;
+  font-family: "Poppins", sans-serif;
+  background: #f7f7f7;
+  min-height: 100vh;
+}
+
+/* ============================
+   PAGE TITLES
+============================ */
+.page-title {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 34px;
+  font-weight: 700;
+  color: #222;
+}
+
+.subtitle {
+  text-align: center;
+  margin-top: 6px;
+  font-size: 18px;
+  color: #666;
+}
+
+/* ============================
+   SEARCH BAR
+============================ */
+.search-input {
+  width: 60%;
+  max-width: 450px;
+  display: block;
+  margin: 25px auto;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.search-input:focus {
+  border-color: #ff3e6c;
+  box-shadow: 0 0 4px rgba(255, 62, 108, 0.3);
+}
+
+/* ============================
+   CATEGORY BUTTONS
+============================ */
+.category-bar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 10px 0 20px;
+}
+
+.cat-btn {
+  padding: 8px 18px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cat-btn:hover {
+  background: #ff3e6c;
+  color: white;
+  border-color: #ff3e6c;
+}
+
+/* ============================
+   PRODUCT GRID
+============================ */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ============================
+   PRODUCT CARD
+============================ */
+.product-card {
+  background: white;
+  padding: 15px;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-image-wrapper {
+  width: 100%;
+  height: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-image-wrapper img {
+  width: 170px;
+  height: 170px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.product-title {
+  font-size: 15px;
+  margin-top: 10px;
+  color: #222;
+  height: 42px;
+  overflow: hidden;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+/* ============================
+   CARD BUTTONS
+============================ */
+.btns {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.btns button {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  margin: 0 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.25s ease;
+}
+
+.btns button:first-child {
+  background: #f0f0f0;
+}
+
+.btns button:first-child:hover {
+  background: #e3e3e3;
+}
+
+.btns button:last-child {
+  background: #ff3e6c;
+  color: white;
+}
+
+.btns button:last-child:hover {
+  background: #e7345f;
+}
+
+/* ============================
+   NO RESULTS
+============================ */
+.no-results {
+  text-align: center;
+  width: 100%;
+  padding: 30px;
+  font-size: 18px;
+  color: #666;
+}
+
+/* ============================
+   CART POPUP (from your code)
+============================ */
+.cart-popup {
+  position: fixed;
+  top: 10%;
+  right: 20px;
+  background: white;
+  width: 350px;
+  max-height: 80vh;
+  padding: 20px;
+  border-radius: 14px;
+  overflow-y: auto;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.25);
+  animation: slideIn 0.3s ease;
+  z-index: 999;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(80px); opacity: 0; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+
+.close-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.close-btn:hover {
+  background: black;
+}

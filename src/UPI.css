@@ -1,0 +1,172 @@
+/* Background blur */
+.upi-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Card */
+.upi-card {
+  background: white;
+  padding: 25px 30px;
+  width: 420px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+/* Tabs */
+.upi-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.tab.active {
+  background: #7b2ff7;
+  color: white;
+}
+
+/* UPI app buttons */
+.upi-apps {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.upi-app-btn {
+  flex: 1;
+  padding: 10px;
+  margin: 0 3px;
+  border: 2px solid #bbb;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+}
+
+.upi-app-btn.selected {
+  background: #7b2ff7;
+  color: white;
+  border-color: #7b2ff7;
+}
+
+/* Inputs */
+.upi-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+  margin-top: 12px;
+}
+
+/* QR */
+.qr-section {
+  margin-top: 15px;
+}
+
+.qr-box {
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 10px;
+  display: inline-block;
+  margin: 10px 0;
+}
+
+.scan-text {
+  margin-top: 8px;
+  color: #555;
+}
+
+/* COD box */
+.cod-box {
+  background: #f7f7f7;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+  color: #444;
+}
+
+/* Pay button */
+.pay-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #7b2ff7;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cancel-btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #ff4444;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Success animation */
+.success-box {
+  text-align: center;
+}
+
+.success-circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #4caf50;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 45px;
+}
+
+.success-text {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #4caf50;
+}
+
+/* Loader */
+.loader-ring {
+  width: 60px;
+  height: 60px;
+  border: 6px solid #ddd;
+  border-top-color: #7b2ff7;
+  border-radius: 50%;
+  margin: auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
